@@ -1,0 +1,34 @@
+# 依赖目录
+node_modules/
+
+# 虚拟环境
+venv/
+env/
+
+# 上传目录
+backend/uploads/
+
+# 编译输出
+dist/
+
+# 缓存文件
+*.pyc
+__pycache__/
+
+# IDE文件
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.temp
+
+# 环境变量文件
+.env
+.env.local
+
+# 日志文件
+*.log
+
+# 数据库文件
+*.db

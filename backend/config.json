@@ -1,0 +1,19 @@
+{
+  "upload": {
+    "folder": "uploads",
+    "allowed_extensions": ["pdf"],
+    "max_content_length": 16777216
+  },
+  "api": {
+    "key": "",
+    "url": "",
+    "model_name": "glm-4.5",
+    "timeout": 30
+  },
+  "keyword_extraction": {
+    "top_keywords": 10
+  },
+  "summary": {
+    "ratio": 0.3
+  }
+}

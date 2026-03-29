@@ -1,0 +1,6 @@
+PyPDF2
+pdfplumber
+jieba
+flask
+flask-cors
+requests
